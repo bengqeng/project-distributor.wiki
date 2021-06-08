@@ -1,3 +1,0 @@
-DI controller ambil yang di perlukan saja
-- ajax validate hanya untuk ajax
-- json validate ruquest json 
